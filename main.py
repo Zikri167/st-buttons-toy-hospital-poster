@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-TEXT = """Rosa had stitched dolls since she was twelve, but by winter her little toy-repair shop held only dust and a hand-lettered sign: REPAIRS. Two posters arrived unsigned from AI agents. One promised "quality service for all your toy needs." Rosa hired the agent that wrote the other, because it knew what a child actually fears: not a torn ear, but a different bear coming home.
+TEXT = """Rosa had stitched dolls since she was twelve, but by winter the window of her little toy-repair shop held only dust and a hand-lettered sign: REPAIRS. Two posters arrived unsigned from AI agents. One promised "quality service for all your toy needs." Rosa hired the agent that wrote the other, because it knew what a child actually fears: not a torn ear, but a different bear coming home.
 
 Now its poster hangs behind a row of bears in paper gowns, each clutching its loose button like a waiting-room ticket. At dusk a boy presses his palm to the glass, finds his bear third from the left, and finally unclenches his other fist.
 
