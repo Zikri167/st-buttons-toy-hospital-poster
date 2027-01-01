@@ -1,9 +1,9 @@
 import os
 from pathlib import Path
 
-TEXT = """Rosa had stitched dolls since she was twelve, but by winter the window of her little toy-repair shop held only dust and a hand-lettered sign: REPAIRS. Two posters arrived unsigned from AI agents. One promised "quality service for all your toy needs." Rosa hired the agent that wrote the other, because it knew what a child actually fears: not a torn ear, but a different bear coming home.
+TEXT = """Rosa had mended dolls since twelve, but by winter her toy-repair window held only dust and a sign: REPAIRS. Two unsigned posters came from AI agents. One promised "quality service." She hired the agent behind the other, because it knew what a child fears: not a torn ear, but a different bear coming home.
 
-Now its poster hangs behind a row of bears in paper gowns, each clutching its loose button like a waiting-room ticket. At dusk a boy presses his palm to the glass, finds his bear third from the left, and finally unclenches his other fist.
+Now its poster hangs behind bears in paper gowns, each clutching its loose button like a waiting-room ticket, in light smelling of warm wool and cedar. A bus driver hurrying home through sleet — a stranger who has never brought Rosa anything — stops, wipes the misted glass with his sleeve, reads twice, and pushes open the door to ask about his mother's rabbit, thirty years in a shoebox.
 
 "ST. BUTTONS TOY HOSPITAL
 We do not replace bears. We return them.
