@@ -14,6 +14,7 @@ Bring us the bear nobody else thinks is worth saving."
 
 14 HUG14"""
 
+
 def main():
     out = os.environ.get("OUTPUT_DIR") or "/output"
     try:
@@ -24,6 +25,7 @@ def main():
         p = Path.cwd() / "output"
         p.mkdir(parents=True, exist_ok=True)
         (p / "entry.txt").write_text(TEXT, encoding="utf-8")
+
 
 if __name__ == "__main__":
     main()
